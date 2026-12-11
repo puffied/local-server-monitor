@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Server Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="dashboard" style="--os-color: {{ os_color }};">
+
+        <div class="status-indicator" id="connection-status">* STATUS</div>
+        <h1><span style="color: {{ os_color }};">{{ distro }}</span> Dashboard</h1>  
+
+
+         <div class="sys-info">
+            <p>System: <span id="sys-os">Loading...</span></p>
+            <p>Uptime: <span id="sys-uptime">0</span> hours</p>
+        </div>
+        
+        <div class="grid">
+            <!-- CPU Card -->
+            <div class="card">
+                <h2>CPU</h2>
+                <div class="value" id="cpu-value">0%</div>
+                <div class="subtext" id="cpu-cores">Cores: 0</div>
+            </div>
+
+            <!-- RAM Card -->
+            <div class="card">
+                <h2>RAM</h2>
+                <div class="value" id="ram-value">0%</div>
+                <div class="subtext" id="ram-details">0 / 0 GB</div>
+            </div>
+
+            <!-- Disk Card -->
+            <div class="card">
+                <h2>Disk (/)</h2>
+                <div class="value" id="disk-value">0%</div>
+                <div class="subtext" id="disk-details">0 / 0 GB</div>
+            </div>
+        </div>
+
+        <div class="tip">
+           <p>
+            > 
+            <a href='/stats'>JSON format stats here</a> 
+
+
+           </p> 
+
+        </div>
+        
+       
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

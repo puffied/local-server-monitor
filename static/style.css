@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f0f14;
+    color: #e5e5e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.dashboard {
+    background: #1a1a24;
+    border: 1px solid #1a1a24;
+    padding: 30px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.status-indicator {
+    text-align: right;
+    top: 20px;
+    right: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #4caf50;
+    transition: color 0.3s;
+}
+
+.status-indicator.offline {
+    color: #f44336;
+}
+
+h1 {
+    margin-bottom: 10px;
+    text-align: left;
+    color: #fff;
+}
+
+.sys-info {
+    text-align: left;
+    color: #fff;
+    font-size: 17px;
+    margin-bottom: 50px;
+}
+
+.sys-info p {
+    margin: 8px 0;
+    color: #fff;
+}
+
+.sys-info span {
+    color: #fff;
+    font-weight: bolder;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #0f0f14;
+    padding: 20px;
+    text-align: center;
+}
+
+.card h2 {
+    font-size: 16px;
+    color: #ffff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.value {
+    font-size: 42px;
+    font-weight: bolder;
+    color: var(--os-color);
+    margin-bottom: 5px;
+}
+
+.subtext {
+    font-size: 16px;
+    font-weight: bolder;
+    color: #e5e5e5;
+}
+
+.tip a {
+    color: #fff;
+}

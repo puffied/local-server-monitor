@@ -1,4 +1,4 @@
-// Eine Funktion, die die Daten vom Python-Server holt
+// fetches data
 async function fetchStats() {
 
     const statusEl = document.getElementById('connection-status');

@@ -21,7 +21,7 @@ pip install flask psutil
 python app.py
 
 
-Then open your browser at: http://localhost:5000/ to view your live dashboard!
+Then open your browser at: http://localhost:5000/ to view your live dashboard
 
 ## JSON API
 If you want to use the raw data for other scripts or tools, you can access it at:
